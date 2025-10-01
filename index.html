@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head>
+  <!-- 
+    Barnabas Jenofi - Personal ISU Student Page
+    Unofficial student page. "International Space University" named here for study use only.
+  -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Barnabas Jenofi | ISU MSS 26</title>
+  <meta name="description" content="Barnabas Jenofi - Postgrad STEM student at ISU MSS 26. Focus on ISRU, Sustainability, Business Development.">
+  <meta name="author" content="Barnabas Jenofi">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Barnabas Jenofi | ISU MSS 26">
+  <meta property="og:description" content="Postgrad STEM student with focus on ISRU, Sustainability, Business Development.">
+  <meta property="og:type" content="website">
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+  <style>
+    :root {
+      --isu-blue: #0b3d91;
+      --isu-gold: #f0b429;
+      --isu-ink:  #0d1b2a;
+      --isu-sky:  #e6f1ff;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    }
+    body {
+      scroll-behavior: smooth;
+    }
+    a.skip-link {
+      position: absolute;
+      top: -40px;
+      left: 0;
+      background: var(--isu-gold);
+      color: black;
+      padding: 8px;
+      z-index: 100;
+    }
+    a.skip-link:focus {
+      top: 0;
+    }
+    header.hero {
+      background: var(--isu-blue);
+      color: white;
+      padding: 5rem 1rem;
+      text-align: center;
+    }
+    header.hero h1 {
+      font-size: 2.5rem;
+      font-weight: bold;
+    }
+    section {
+      padding: 4rem 1rem;
+    }
+    .timeline {
+      border-left: 3px solid var(--isu-gold);
+      margin-left: 1rem;
+      padding-left: 1rem;
+    }
+    .timeline-item {
+      margin-bottom: 2rem;
+    }
+    footer {
+      background: var(--isu-ink);
+      color: white;
+      text-align: center;
+      padding: 1rem;
+    }
+  </style>
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to content</a>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg sticky-top navbar-dark bg-dark">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">Barnabas Jenofi</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+          <li class="nav-item"><a class="nav-link" href="#cv">CV</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          <li class="nav-item"><a class="nav-link" href="#edit-checklist">Edit Checklist</a></li>
+        </ul>
+        <button class="btn btn-outline-light" id="themeToggle" aria-label="Toggle theme">
+          <i class="bi bi-moon-fill"></i>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header class="hero">
+    <h1>Barnabas Jenofi</h1>
+    <p>I'm a postgrad STEM student with a focus on the space sector.</p>
+    <div class="mt-3">
+      <a href="#projects" class="btn btn-light m-1">Projects</a>
+      <a href="#cv" class="btn btn-light m-1">CV</a>
+      <a href="#contact" class="btn btn-light m-1">Contact</a>
+    </div>
+    <p class="mt-3"><small>Unofficial student page. “International Space University” named here for study use only.</small></p>
+  </header>
+
+  <main id="main">
+    <!-- About -->
+    <section id="about" class="container">
+      <h2>About</h2>
+      <p>MSS 26 student. Based in Amsterdam, The Netherlands and Budapest, Hungary.</p>
+      <h3>Focus</h3>
+      <ul>
+        <li>ISRU</li>
+        <li>Sustainability</li>
+        <li>Business Development</li>
+      </ul>
+      <h3>Tools</h3>
+      <ul>
+        <li>Python</li>
+        <li>MATLAB</li>
+        <li>Excel</li>
+        <li>Git</li>
+        <li>LaTeX</li>
+        <li>QGIS</li>
+        <li>STK</li>
+        <li>Fusion 360</li>
+        <li>Tableau</li>
+      </ul>
+      <h3>Languages</h3>
+      <p>English, Hungarian, Dutch, German</p>
+      <h3>Interests</h3>
+      <ul>
+        <li>Lunar exploration</li>
+        <li>Clean energy</li>
+        <li>Startups</li>
+        <li>Data visualization</li>
+        <li>Kitesurfing</li>
+      </ul>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="container">
+      <h2>Projects</h2>
+      <div class="row row-cols-1 row-cols-md-3 g-4">
+        <div class="col">
+          <div class="card h-100">
+            <div class="card-body">
+              <h5 class="card-title">Lunar ISRU Capability Map</h5>
+              <p class="card-text">Mapped European ISRU players and tech maturity to guide de-risking.</p>
+              <ul>
+                <li>Python + Excel | curated datasets</li>
+                <li>TRL scoring + gap analysis</li>
+                <li>Actionable roadmap</li>
+              </ul>
+              <a href="https://github.com/bjenofi/isru-capability-map" class="btn btn-primary">Code</a>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card h-100">
+            <div class="card-body">
+              <h5 class="card-title">Regolith-to-Metal Spare Parts Study</h5>
+              <p class="card-text">Assessed printing routes for lunar spares from raw regolith alloys.</p>
+              <ul>
+                <li>Materials data + literature</li>
+                <li>Process trade study</li>
+                <li>Design rules for low-grade alloys</li>
+              </ul>
+              <a href="https://github.com/bjenofi/lunar-metal-spares" class="btn btn-primary">Code</a>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card h-100">
+            <div class="card-body">
+              <h5 class="card-title">Lunar Logistics Market Sizing</h5>
+              <p class="card-text">Built a bottom-up TAM for surface logistics under ISRU scenarios.</p>
+              <ul>
+                <li>Assumptions workbook</li>
+                <li>Scenario modeling</li>
+                <li>Sensitivity results</li>
+              </ul>
+              <a href="https://github.com/bjenofi/lunar-logistics-sizing" class="btn btn-primary">Code</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="container">
+      <h2>Experience</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <h5>ISRU Commercialization Intern <small>@ ESA (2025)</small></h5>
+          <p>Built capability map; proposed de-risking paths for industry partners.</p>
+        </div>
+        <div class="timeline-item">
+          <h5>Team Project <small>@ ISU Space Resources (2024–2025)</small></h5>
+          <p>Evaluated ISRU value chains; presented ops concept and roadmap.</p>
+        </div>
+        <div class="timeline-item">
+          <h5>Business Development Intern <small>@ NewSpace startup (2023–2024)</small></h5>
+          <p>Scoped partnerships; supported market models and pitch material.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CV -->
+    <section id="cv" class="container">
+      <h2>CV</h2>
+      <button id="cvBtn" class="btn btn-primary d-none">Open CV</button>
+      <p id="cvNote">Add cv.pdf to enable the CV button.</p>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="container">
+      <h2>Contact</h2>
+      <p>Email: <span id="email">barnabas.jenofi@gmail.com</span></p>
+      <a id="mailLink" href="mailto:barnabas.jenofi@gmail.com" class="btn btn-primary m-1">Email</a>
+      <button id="copyEmailBtn" class="btn btn-secondary m-1">Copy email</button>
+    </section>
+
+    <!-- Edit Checklist -->
+    <section id="edit-checklist" class="container">
+      <h2>Edit Checklist</h2>
+      <ul>
+        <li>Update bio text</li>
+        <li>Add or remove tools</li>
+        <li>Replace project links</li>
+        <li>Add profile image</li>
+        <li>Upload cv.pdf</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> Barnabas Jenofi. Unofficial student page.</p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script>
+    // Current year
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    // Theme toggle
+    const themeToggle = document.getElementById("themeToggle");
+    function setTheme(theme) {
+      document.documentElement.setAttribute("data-bs-theme", theme);
+      localStorage.setItem("theme", theme);
+      themeToggle.innerHTML = theme === "dark" ? '<i class="bi bi-sun-fill"></i>' : '<i class="bi bi-moon-fill"></i>';
+    }
+    const savedTheme = localStorage.getItem("theme") || "dark";
+    setTheme(savedTheme);
+    themeToggle.addEventListener("click", () => {
+      const current = document.documentElement.getAttribute("data-bs-theme");
+      setTheme(current === "dark" ? "light" : "dark");
+    });
+
+    // CV check
+    fetch("cv.pdf", { method: "HEAD" }).then(res => {
+      if (res.ok) {
+        document.getElementById("cvBtn").classList.remove("d-none");
+        document.getElementById("cvBtn").onclick = () => window.open("cv.pdf", "_blank");
+        document.getElementById("cvNote").style.display = "none";
+      }
+    }).catch(() => {});
+
+    // Contact helpers
+    const email = document.getElementById("email").textContent;
+    document.getElementById("mailLink").href = "mailto:" + email;
+    document.getElementById("copyEmailBtn").addEventListener("click", () => {
+      navigator.clipboard.writeText(email).then(() => {
+        const btn = document.getElementById("copyEmailBtn");
+        btn.textContent = "Copied!";
+        setTimeout(() => { btn.textContent = "Copy email"; }, 2000);
+      });
+    });
+  </script>
+</body>
+</html>
